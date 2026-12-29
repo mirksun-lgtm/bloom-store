@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Правовая информация — Bloom Store</title>
+    <style>
+      :root { --bg:#F8F5F0; --primary:#294536; --sand:#EDE5DA; --text:#1F2A24; --muted:#5E6A62; }
+      * { box-sizing: border-box; }
+      body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      main { width:min(100% - 40px, 820px); margin:0 auto; padding:48px 0 64px; }
+      a { color:var(--primary); }
+      .back { display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:8px 18px; border:1px solid var(--primary); border-radius:999px; text-decoration:none; font-weight:600; font-size:14px; margin-bottom:28px; }
+      h1 { font-family:Georgia, "Times New Roman", serif; font-weight:400; color:var(--primary); font-size:clamp(28px, 5vw, 42px); line-height:1.15; margin:0 0 12px; }
+      h2 { font-family:Georgia, "Times New Roman", serif; font-weight:400; color:var(--primary); font-size:clamp(22px, 3vw, 30px); margin:36px 0 10px; }
+      .demo-bar { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; padding:8px 16px; background:#294536; color:#F8F5F0; font-size:12.5px; line-height:1.4; text-align:center; }
+      .demo-bar__badge { flex-shrink:0; padding:2px 8px; border-radius:999px; background:#E8B4B5; color:#294536; font-size:11px; font-weight:700; letter-spacing:.08em; }
+      p, li { color:var(--muted); }
+      .notice { padding:16px 18px; background:var(--sand); border-radius:14px; color:var(--text); font-size:14px; margin:0 0 28px; }
+      section { scroll-margin-top:24px; }
+    </style>
+  </head>
+  <body>
+    <div class="demo-bar" role="note">
+      <span class="demo-bar__badge">ДЕМО</span>
+      <span>Демо-сайт для портфолио — не действующий магазин. Заказы не принимаются, оплата не проводится.</span>
+    </div>
+    <main>
+      <a class="back" href="./">← На главную</a>
+      <h1>Правовая информация</h1>
+      <p class="notice">
+        Демо-сайт для портфолио. Демонстрационный шаблон. Тексты ниже — заготовки: перед реальным запуском владелец бизнеса
+        должен заполнить реквизиты продавца (наименование, УНП, адрес) и проверить документы на соответствие законодательству
+        Республики Беларусь.
+      </p>
+
+      <section id="privacy">
+        <h2>Политика обработки персональных данных</h2>
+        <p>
+          Настоящая политика определяет порядок обработки персональных данных посетителей сайта. В демонстрационной версии
+          сайт не собирает и не сохраняет персональные данные: заказ оформляется в мессенджере, а корзина хранится только
+          в браузере пользователя.
+        </p>
+        <p>
+          При подключении форм обратной связи, аналитики или онлайн-оплаты владельцу бизнеса необходимо указать здесь
+          перечень обрабатываемых данных, цели и сроки обработки, а также порядок отзыва согласия.
+        </p>
+        <p>[Место для реквизитов оператора: наименование, УНП, адрес, контакты.]</p>
+      </section>
+
+      <section id="delivery-payment">
+        <h2>Условия доставки и оплаты</h2>
+        <p>
+          Условия доставки, самовывоза и оплаты являются демонстрационными и настраиваются в конфигурации магазина
+          (<code>config/store.json</code>). Сайт не проводит оплату и не подтверждает заказ автоматически: детали
+          согласуются с продавцом в мессенджере.
+        </p>
+        <p>
+          Перед запуском владельцу бизнеса необходимо указать достоверные условия доставки, оплаты и возврата, а также
+          сведения о продавце.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

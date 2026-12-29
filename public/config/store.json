@@ -1,0 +1,424 @@
+{
+  "template": "bloom-store",
+  "businessName": "Bloom Store",
+  "tagline": "Цветы, которые дарят эмоции",
+  "city": "Минск",
+  "currency": "BYN",
+  "phone": "",
+  "telegram": "",
+  "whatsapp": "",
+  "address": "",
+  "workingHours": "",
+  "deliveryDescription": "Бережно собираем букеты и доставляем по Минску. Условия доставки — демонстрационные и настраиваются в конфигурации.",
+  "logo": "assets/images/logo.svg",
+  "theme": {
+    "background": "#F8F5F0",
+    "primary": "#294536",
+    "sage": "#A7B49B",
+    "rose": "#E8B4B5",
+    "sand": "#EDE5DA",
+    "text": "#1F2A24",
+    "muted": "#5E6A62",
+    "surface": "#FFFFFF"
+  },
+  "nav": [
+    {
+      "label": "Каталог",
+      "href": "catalog.html"
+    },
+    {
+      "label": "О нас",
+      "href": "./#about"
+    },
+    {
+      "label": "Доставка",
+      "href": "./#delivery"
+    },
+    {
+      "label": "Контакты",
+      "href": "./#contacts"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Цветочный магазин в Минске",
+    "title": "Дарите эмоции, а не просто цветы",
+    "subtitle": "Свежие букеты и авторские композиции с доставкой по Минску",
+    "button": "Выбрать букет",
+    "buttonHref": "catalog.html",
+    "image": "assets/images/hero.webp",
+    "imageAlt": "Букет из розовых гортензий, кремовых роз и эвкалипта"
+  },
+  "sections": {
+    "categories": {
+      "title": "Популярные категории"
+    },
+    "products": {
+      "title": "Популярные букеты",
+      "note": "Демонстрационный каталог"
+    },
+    "delivery": {
+      "title": "Доставим ваши эмоции",
+      "text": "Аккуратно упакуем букет и привезём по Минску. Демонстрационные условия доставки можно заменить в конфигурации магазина.",
+      "button": "Узнать больше",
+      "details": [
+        "Доставка по Минску — по договорённости с магазином.",
+        "Самовывоз — если он указан в настройках магазина.",
+        "Срочные заказы — возможность и время уточняются при подтверждении."
+      ]
+    },
+    "features": {
+      "title": "Почему выбирают Bloom Store",
+      "text": "Свежие цветы, авторские композиции и заказ без лишних шагов.",
+      "items": [
+        {
+          "icon": "flower",
+          "title": "Свежие цветы",
+          "text": "Отбираем букеты под каждый заказ"
+        },
+        {
+          "icon": "sparkle",
+          "title": "Авторские букеты",
+          "text": "Собираем композиции с вниманием к деталям"
+        },
+        {
+          "icon": "chat",
+          "title": "Удобный заказ",
+          "text": "Заказ оформляется через мессенджер"
+        },
+        {
+          "icon": "truck",
+          "title": "Доставка",
+          "text": "Доставляем по Минску по договорённости"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "Отзывы наших клиентов",
+      "note": "Вымышленные отзывы для примера — не реальные покупатели."
+    },
+    "gallery": {
+      "title": "Галерея работ",
+      "note": "Демонстрационная подборка"
+    },
+    "catalog": {
+      "title": "Каталог букетов",
+      "subtitle": "Свежие букеты и авторские композиции с доставкой по Минску",
+      "searchPlaceholder": "Поиск по букетам..."
+    }
+  },
+  "categories": [
+    {
+      "id": "bouquets",
+      "name": "Букеты",
+      "note": "на любой случай",
+      "image": "assets/images/categories/bouquets.webp"
+    },
+    {
+      "id": "roses",
+      "name": "Розы",
+      "note": "классика и нежность",
+      "image": "assets/images/categories/roses.webp"
+    },
+    {
+      "id": "compositions",
+      "name": "Авторские композиции",
+      "note": "ручная сборка",
+      "image": "assets/images/categories/compositions.webp"
+    },
+    {
+      "id": "gifts",
+      "name": "Подарки",
+      "note": "с особой заботой",
+      "image": "assets/images/categories/gifts.webp"
+    },
+    {
+      "id": "seasonal",
+      "name": "Сезонные предложения",
+      "note": "лучшее в сезоне",
+      "image": "assets/images/categories/seasonal.webp"
+    }
+  ],
+  "products": [
+    {
+      "id": "nezhnost",
+      "name": "Букет «Нежность»",
+      "category": "bouquets",
+      "price": 89,
+      "description": "Нежный букет розовых роз в мягкой упаковке — для комплимента или свидания.",
+      "composition": "Розы, зелень, упаковочная бумага",
+      "image": "assets/images/products/nezhnost.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "romantika",
+      "name": "Букет «Романтика»",
+      "category": "roses",
+      "price": 99,
+      "description": "Красные розы в контрастной упаковке с воздушным гипсофилом.",
+      "composition": "Красные розы, гипсофила, упаковка",
+      "image": "assets/images/products/romantika.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "schastye",
+      "name": "Букет «Счастье»",
+      "category": "roses",
+      "price": 79,
+      "description": "Кремовые розы в минималистичной белой упаковке.",
+      "composition": "Кремовые розы, зелень, лента",
+      "image": "assets/images/products/schastye.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "garmoniya",
+      "name": "Букет «Гармония»",
+      "category": "compositions",
+      "price": 119,
+      "description": "Авторская композиция из сезонных цветов в пастельных оттенках.",
+      "composition": "Розы, хризантемы, сезонные цветы, зелень",
+      "image": "assets/images/products/garmoniya.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "vesna",
+      "name": "Букет «Весна»",
+      "category": "seasonal",
+      "price": 89,
+      "description": "Свежие тюльпаны — яркое весеннее настроение в букете.",
+      "composition": "Тюльпаны, зелень",
+      "image": "assets/images/products/vesna.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "lyubov",
+      "name": "Букет «Любовь»",
+      "category": "roses",
+      "price": 109,
+      "description": "Красные розы с акцентной белой розой в декоративной сетке.",
+      "composition": "Красные розы, белая роза, гипсофила, упаковка",
+      "image": "assets/images/products/lyubov.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "krem",
+      "name": "Букет «Кремовая классика»",
+      "category": "bouquets",
+      "price": 105,
+      "description": "Сливочно-розовые розы в шляпной коробке с лентой.",
+      "composition": "Розы, коробка, лента",
+      "image": "assets/images/products/krem.webp",
+      "featured": true,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "utro",
+      "name": "Композиция «Утро»",
+      "category": "gifts",
+      "price": 129,
+      "description": "Композиция в подарочной коробке с розами и сезонными цветами.",
+      "composition": "Розы, сезонные цветы, зелень, коробка",
+      "image": "assets/images/products/utro.webp",
+      "featured": true
+    },
+    {
+      "id": "belye-rozy",
+      "name": "Букет «Белые розы»",
+      "category": "roses",
+      "price": 115,
+      "description": "Букет белых роз в вазе — сдержанная классика.",
+      "composition": "Белые розы, гипсофила, зелень",
+      "image": "assets/images/products/belye-rozy.webp",
+      "featured": false,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    },
+    {
+      "id": "piony",
+      "name": "Букет «Пионы»",
+      "category": "seasonal",
+      "price": 139,
+      "description": "Пышный букет розовых пионов в светлой упаковке.",
+      "composition": "Пионы, упаковка",
+      "image": "assets/images/products/piony.webp",
+      "featured": false,
+      "sizes": [
+        {
+          "name": "Стандарт",
+          "multiplier": 1
+        },
+        {
+          "name": "Премиум",
+          "multiplier": 1.4
+        },
+        {
+          "name": "VIP",
+          "multiplier": 1.9
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "image": "assets/images/gallery/g1.webp",
+      "alt": "Цветочная композиция в корзине"
+    },
+    {
+      "image": "assets/images/gallery/g2.webp",
+      "alt": "Яркий сборный букет"
+    },
+    {
+      "image": "assets/images/gallery/g3.webp",
+      "alt": "Букет пионов в руке"
+    },
+    {
+      "image": "assets/images/gallery/g4.webp",
+      "alt": "Авторский букет на светлой ткани"
+    },
+    {
+      "image": "assets/images/gallery/g5.webp",
+      "alt": "Букет ромашек и лилий в крафтовой бумаге"
+    },
+    {
+      "image": "assets/images/gallery/g6.webp",
+      "alt": "Крупный план розовых роз"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Анна К.",
+      "rating": 5,
+      "text": "Нежный букет, аккуратная упаковка и приятное общение. Спасибо за настроение!"
+    },
+    {
+      "name": "Дмитрий С.",
+      "rating": 5,
+      "text": "Заказывал сюрприз для мамы — всё прошло спокойно и точно по договорённости."
+    },
+    {
+      "name": "Екатерина П.",
+      "rating": 5,
+      "text": "Очень красивые композиции, хочется возвращаться ещё."
+    }
+  ],
+  "showReviews": true,
+  "showGallery": true,
+  "logoLight": "assets/images/logo-light.svg",
+  "demo": {
+    "enabled": true,
+    "badge": "ДЕМО",
+    "notice": "Демо-сайт для портфолио — не действующий магазин. Заказы не принимаются, оплата не проводится."
+  },
+  "showCategories": true,
+  "showProducts": true,
+  "showDelivery": true,
+  "showFeatures": true
+}
